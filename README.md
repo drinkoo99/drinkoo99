@@ -44,17 +44,23 @@ drin@kozhani:~/projects$ ls -l
 | [**stay-in-kosovo**](https://stayinkosovo.netlify.app) | trip planner for Kosovo · JunctionX hackathon, **top 6 / ~30 teams** | `next.js` `prisma` `postgresql` |
 | [**halden**](https://github.com/drinkoo99/halden-rentals) | premium car-rental platform: fleet search with filters, Next.js route handlers on MongoDB, tested with Vitest | `next.js 16` `react 19` `mongodb` |
 
-### `04 / stack --list`
+### `04 / cat skills.json`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&theme=dark" alt="frontend"/><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase,prisma&theme=dark" alt="backend"/><br/>
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,netlify,git,figma,python&theme=dark" alt="tools"/>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,tailwind,bootstrap,html,css&theme=dark" alt="languages and frontend"/><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase,mongodb,redis,prisma,jest,vitest&theme=dark" alt="backend, database and testing"/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,netlify,figma&theme=dark" alt="tools"/>
 </p>
 
-```txt
-testing   → jest · vitest
-also      → rest apis · tanstack query · railway · mixpanel
+```json
+{
+  "languages": ["TypeScript", "JavaScript", "SQL", "Python", "Java"],
+  "frontend":  ["React", "Next.js", "TanStack Query", "Tailwind CSS", "Bootstrap", "HTML", "CSS"],
+  "backend":   ["Node.js", "Express.js", "REST APIs", "Zod"],
+  "database":  ["PostgreSQL", "Supabase", "MongoDB", "Redis", "Prisma"],
+  "testing":   ["Jest", "Vitest"],
+  "tools":     ["Git", "GitHub", "GitHub Actions", "CI/CD", "Docker", "Railway", "Netlify", "Vercel", "Figma", "Mixpanel"]
+}
 ```
 
 ### `05 / ./contact --open-to-work`

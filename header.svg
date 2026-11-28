@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Drin Kozhani - Fullstack developer">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Mono', Consolas, 'Courier New', monospace; }
+    .dim { fill: #5f6b66; }
+    .txt { fill: #e6efe9; }
+    .neon { fill: #3cf5a0; }
+    .star { fill: #ffffff; animation: tw 3.2s ease-in-out infinite; }
+    .s2 { animation-delay: .8s; } .s3 { animation-delay: 1.6s; } .s4 { animation-delay: 2.4s; }
+    @keyframes tw { 0%,100% { opacity: .15 } 50% { opacity: .9 } }
+    .cursor { animation: blink 1.05s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+    .l1 { opacity: 0; animation: in .4s ease-out .3s forwards; }
+    .l2 { opacity: 0; animation: in .4s ease-out 1.0s forwards; }
+    .l3 { opacity: 0; animation: in .4s ease-out 1.7s forwards; }
+    .l4 { opacity: 0; animation: in .4s ease-out 2.4s forwards; }
+    @keyframes in { from { opacity: 0; transform: translateY(4px) } to { opacity: 1; transform: none } }
+  </style>
+
+  <rect width="1000" height="300" rx="14" fill="#050807"/>
+  <rect x=".5" y=".5" width="999" height="299" rx="14" fill="none" stroke="#1d2b25"/>
+
+  <!-- stars -->
+  <circle class="star" cx="610" cy="60" r="1.4"/>
+  <circle class="star s2" cx="905" cy="95" r="1.2"/>
+  <circle class="star s3" cx="770" cy="210" r="1.5"/>
+  <circle class="star s4" cx="880" cy="250" r="1.1"/>
+  <circle class="star s2" cx="690" cy="150" r="1"/>
+  <circle class="star s3" cx="960" cy="40" r="1.3"/>
+  <circle class="star" cx="540" cy="250" r="1"/>
+
+  <!-- window bar -->
+  <circle cx="26" cy="24" r="5" fill="#3cf5a0"/>
+  <circle cx="44" cy="24" r="5" fill="#1d2b25"/>
+  <circle cx="62" cy="24" r="5" fill="#1d2b25"/>
+  <text class="mono dim" x="500" y="29" font-size="13" text-anchor="middle">drin.kozhani — ~/portfolio/</text>
+
+  <!-- prompt -->
+  <g class="l1">
+    <text class="mono" x="40" y="74" font-size="16"><tspan class="neon">drin@kozhani</tspan><tspan class="dim">:</tspan><tspan class="txt">~/portfolio</tspan><tspan class="dim">$ </tspan><tspan class="txt">whoami</tspan></text>
+  </g>
+
+  <!-- name -->
+  <g class="l2">
+    <text class="mono txt" x="40" y="150" font-size="64" font-weight="700" letter-spacing="-1">Drin Kozhani</text>
+    <rect class="cursor" x="486" y="102" width="30" height="58" fill="#3cf5a0"/>
+  </g>
+
+  <!-- role -->
+  <g class="l3">
+    <rect x="40" y="178" width="9" height="9" fill="#3cf5a0"/>
+    <text class="mono neon" x="58" y="187" font-size="14">open to work</text>
+    <text class="mono txt" x="40" y="220" font-size="17">Fullstack developer · React · TypeScript · Node.js</text>
+  </g>
+
+  <!-- tagline -->
+  <g class="l4">
+    <rect x="40" y="240" width="2" height="40" fill="#3cf5a0"/>
+    <text class="mono dim" x="54" y="256" font-size="14">Underneath every screen is a decision about how data</text>
+    <text class="mono dim" x="54" y="276" font-size="14">moves, fails, and scales. I care about both layers.</text>
+  </g>
+</svg>

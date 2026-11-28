@@ -1,9 +1,9 @@
 <a href="https://drinkozhani.dev"><img src="./header.svg" alt="Drin Kozhani — Fullstack developer" width="100%"/></a>
 
 <p>
-  <a href="https://drinkozhani.dev"><img src="https://img.shields.io/badge/%5B_portfolio_%5D-drinkozhani.dev-050807?style=for-the-badge&labelColor=3cf5a0&color=050807" alt="portfolio"/></a>
-  <a href="https://www.linkedin.com/in/drin-kozhani"><img src="https://img.shields.io/badge/%5B_linkedin_%5D-drin--kozhani-050807?style=for-the-badge&labelColor=3cf5a0&color=050807" alt="linkedin"/></a>
-  <a href="mailto:dkozhani88@gmail.com"><img src="https://img.shields.io/badge/%5B_contact_%5D-dkozhani88%40gmail.com-050807?style=for-the-badge&labelColor=3cf5a0&color=050807" alt="email"/></a>
+  <a href="https://drinkozhani.dev"><img src="https://img.shields.io/badge/%5B_portfolio_%5D-3cf5a0?style=for-the-badge" alt="portfolio"/></a>
+  <a href="https://www.linkedin.com/in/drin-kozhani"><img src="https://img.shields.io/badge/%5B_linkedin_%5D-3cf5a0?style=for-the-badge" alt="linkedin"/></a>
+  <a href="mailto:dkozhani88@gmail.com"><img src="https://img.shields.io/badge/%5B_contact_%5D-3cf5a0?style=for-the-badge" alt="contact"/></a>
 </p>
 
 ### `01 / whoami`
@@ -42,7 +42,7 @@ drin@kozhani:~/projects$ ls -l
 |---|---|---|
 | [**albo.gg**](https://albo-gg.vercel.app) | home for Albanian CS2 players: news, events, stats, live scores + admin panel | `next.js` `typescript` `supabase` |
 | [**stay-in-kosovo**](https://stayinkosovo.netlify.app) | trip planner for Kosovo · JunctionX hackathon, **top 6 / ~30 teams** | `next.js` `prisma` `postgresql` |
-| [**kontur-architecture**](https://github.com/drinkoo99/kontur-architecture-website) | studio site with filterable project index and galleries, used by the client as reference | `react` `vite` `tailwind` |
+| [**halden**](https://github.com/drinkoo99/halden-rentals) | premium car-rental platform: fleet search with filters, Next.js route handlers on MongoDB, tested with Vitest | `next.js 16` `react 19` `mongodb` |
 
 ### `04 / stack --list`
 
@@ -64,4 +64,3 @@ $ echo "hiring a junior who ships? let's talk."
 hiring a junior who ships? let's talk.
 ```
 
-<sub><code>[ drinkozhani.dev ]</code> · <code>[ linkedin.com/in/drin-kozhani ]</code> · <code>[ dkozhani88@gmail.com ]</code></sub>
